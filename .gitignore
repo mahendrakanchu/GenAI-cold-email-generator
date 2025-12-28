@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+
+# ChromaDB / vector store
+vectorstore/
+chroma/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+email_generator.ipynb
+tutorial_groq.ipynb

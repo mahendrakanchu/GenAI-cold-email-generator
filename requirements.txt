@@ -1,0 +1,21 @@
+# Core LangChain (aligned versions)
+langchain==0.2.16
+langchain-core==0.2.38
+langchain-community==0.2.16
+langchain-groq==0.1.9
+
+# Vector database
+chromadb==0.5.0
+
+# Embeddings
+sentence-transformers==2.7.0
+torch>=2.0.0
+
+# App framework
+streamlit==1.35.0
+
+# Utilities
+pandas==2.0.3
+python-dotenv==1.0.1
+requests>=2.31.0
+beautifulsoup4>=4.12.2
